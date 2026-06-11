@@ -1,0 +1,5 @@
+hospital_size,avg_rate,best_rate,worst_rate,hospital_count
+Large (300-599),22.0,16.5,27.4,778
+Medium (100-299),22.01,18.0,31.3,1086
+Small (<100),21.88,18.9,26.2,1203
+Very Large (600+),21.97,16.3,27.2,528

@@ -1,0 +1,15 @@
+measure_name,avg_rate,best_rate,worst_rate,hospital_count
+Heart failure (HF) 30-Day Readmission Rate,21.96,16.3,31.3,3660
+Rate of readmission for chronic obstructive pulmonary disease (COPD) patients,20.0,15.9,26.1,3657
+Pneumonia (PN) 30-Day Readmission Rate,17.11,12.9,24.7,4096
+Acute Myocardial Infarction (AMI) 30-Day Readmission Rate,16.89,13.1,20.6,2166
+Pneumonia (PN) 30-Day Mortality Rate,16.4,8.7,26.8,4096
+Rate of readmission after discharge from hospital (hospital-wide),15.58,10.8,19.9,4402
+Death rate for stroke patients,14.93,9.3,23.3,2679
+Rate of readmission for CABG,14.41,10.9,19.9,1028
+Acute Myocardial Infarction (AMI) 30-Day Mortality Rate,14.06,9.4,20.0,2390
+Rate of readmission for stroke patients,12.57,9.1,17.7,2611
+Heart failure (HF) 30-Day Mortality Rate,12.16,6.6,17.9,3626
+Death rate for chronic obstructive pulmonary disease (COPD) patients,8.08,4.6,14.1,3599
+Rate of readmission after hip/knee replacement,4.61,2.4,7.8,2736
+Death rate for CABG,3.33,1.4,8.3,1039
